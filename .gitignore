@@ -1,0 +1,7 @@
+exampleApp/
+myapp/__pycache__
+myapp/build
+myapp/dist/EjoinDeviceMonitor/
+myapp/EDevMonitor.spec
+myapp/EjoinMonitor.spec
+
